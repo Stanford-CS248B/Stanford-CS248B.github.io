@@ -744,6 +744,113 @@
       </li>
     </ul>
 
+    <h3 class="resource_group">Rigid Body Contact (Lecture 18)</h3>
+    <ul>
+      <li><span class="bold_text">Background reading</span>
+        <ul>
+          <li>D. Baraff. <i>Rigid Body Simulation</i>. A chapter of <i>Physically Based Modeling</i>, SIGGRAPH 2001
+            course notes. Online (1997 edition):
+            <a href="https://www.cs.cmu.edu/~baraff/sigcourse/notesd1.pdf" target="_blank" rel="noopener">Part I</a>,
+            <a href="https://www.cs.cmu.edu/~baraff/sigcourse/notesd2.pdf" target="_blank" rel="noopener">Part II (contact)</a>.</li>
+          <li>J. Bender, K. Erleben, J. Trinkle, and E. Coumans.
+            <a href="https://doi.org/10.2312/conf/EG2012/stars/095-134" target="_blank" rel="noopener"><i>Interactive Simulation of Rigid Body Dynamics in Computer Graphics</i></a>.
+            Eurographics 2012 State of the Art Reports, pp. 95&ndash;134.
+            <a href="https://doi.org/10.1111/cgf.12272" target="_blank" rel="noopener">Journal version</a> (Bender, Erleben, Trinkle): Computer Graphics
+            Forum 33(1):246&ndash;270, 2014.</li>
+          <li>S. Andrews, K. Erleben, and Z. Ferguson.
+            <a href="https://doi.org/10.1145/3532720.3535640" target="_blank" rel="noopener"><i>Contact and Friction Simulation for Computer Graphics</i></a>. ACM SIGGRAPH
+            2022 Courses.</li>
+          <li>D. E. Stewart. <a href="https://doi.org/10.1137/S0036144599360110" target="_blank" rel="noopener"><i>Rigid-Body Dynamics with Friction and Impact</i></a>.
+            SIAM Review 42(1):3&ndash;39, 2000.</li>
+        </ul>
+      </li>
+      <li><span class="bold_text">Painlev&eacute;'s paradox</span>
+        <ul>
+          <li>P. Painlev&eacute;. <i>Sur les lois du frottement de glissement</i>. Comptes Rendus de
+            l'Acad&eacute;mie des Sciences 121:112&ndash;115, 1895.</li>
+          <li>A. R. Champneys and P. L. V&aacute;rkonyi.
+            <a href="https://doi.org/10.1093/imamat/hxw027" target="_blank" rel="noopener"><i>The Painlev&eacute; paradox in contact mechanics</i></a>. IMA Journal of Applied
+            Mathematics 81(3):538&ndash;588, 2016.</li>
+          <li>D. E. Stewart.
+            <a href="https://doi.org/10.1016/S0764-4442(97)84784-2" target="_blank" rel="noopener"><i>Existence of solutions to rigid body dynamics and the Painlev&eacute; paradoxes</i></a>.
+            Comptes Rendus de l'Acad&eacute;mie des Sciences, S&eacute;rie I 325(6):689&ndash;693, 1997.</li>
+          <li>D. E. Stewart.
+            <a href="https://doi.org/10.1007/s002050050129" target="_blank" rel="noopener"><i>Convergence of a Time-Stepping Scheme for Rigid-Body Dynamics and Resolution of Painlev&eacute;'s Problem</i></a>.
+            Archive for Rational Mechanics and Analysis 145(3):215&ndash;260, 1998.</li>
+        </ul>
+      </li>
+      <li><span class="bold_text">Impulses and velocity-level time stepping</span>
+        <ul>
+          <li>B. Mirtich and J. Canny. <a href="https://doi.org/10.1145/199404.199436" target="_blank" rel="noopener"><i>Impulse-based Simulation of Rigid Bodies</i></a>.
+            Proc. 1995 Symposium on Interactive 3D Graphics, pp. 181ff.</li>
+          <li>D. E. Stewart and J. C. Trinkle.
+            <a href="https://doi.org/10.1002/(SICI)1097-0207(19960815)39:15%3C2673::AID-NME972%3E3.0.CO;2-I" target="_blank" rel="noopener"><i>An Implicit Time-Stepping Scheme for Rigid Body Dynamics with Inelastic Collisions and Coulomb Friction</i></a>.
+            International Journal for Numerical Methods in Engineering 39(15):2673&ndash;2691, 1996.</li>
+          <li>M. Anitescu and F. A. Potra.
+            <a href="https://doi.org/10.1023/A:1008292328909" target="_blank" rel="noopener"><i>Formulating Dynamic Multi-Rigid-Body Contact Problems with Friction as Solvable Linear Complementarity Problems</i></a>.
+            Nonlinear Dynamics 14(3):231&ndash;247, 1997.</li>
+          <li>M. Anitescu, F. A. Potra, and D. E. Stewart.
+            <a href="https://doi.org/10.1016/S0045-7825(98)00380-6" target="_blank" rel="noopener"><i>Time-stepping for three-dimensional rigid body dynamics</i></a>. Computer
+            Methods in Applied Mechanics and Engineering 177(3&ndash;4):183&ndash;197, 1999.</li>
+          <li>D. M. Kaufman, S. Sueda, D. L. James, and D. K. Pai.
+            <a href="https://doi.org/10.1145/1409060.1409117" target="_blank" rel="noopener"><i>Staggered Projections for Frictional Contact in Multibody Systems</i></a>. ACM
+            Transactions on Graphics 27(5), 2008.</li>
+          <li>C. L. Lawson and R. J. Hanson. <a href="https://doi.org/10.1137/1.9781611971217" target="_blank" rel="noopener"><i>Solving Least Squares Problems</i></a>.
+            Prentice-Hall, 1974; SIAM reprint, 1995.</li>
+        </ul>
+      </li>
+      <li><span class="bold_text">Solvers and current methods</span>
+        <ul>
+          <li>R. Tonge, F. Benevolenski, and A. Voroshilov.
+            <a href="https://doi.org/10.1145/2185520.2185601" target="_blank" rel="noopener"><i>Mass Splitting for Jitter-Free Parallel Rigid Body Simulation</i></a>. ACM
+            Transactions on Graphics 31(4), 2012.</li>
+          <li>E. Todorov, T. Erez, and Y. Tassa.
+            <a href="https://doi.org/10.1109/IROS.2012.6386109" target="_blank" rel="noopener"><i>MuJoCo: A physics engine for model-based control</i></a>. IEEE/RSJ IROS 2012,
+            pp. 5026&ndash;5033.</li>
+          <li>E. Todorov.
+            <a href="https://doi.org/10.1109/ICRA.2014.6907751" target="_blank" rel="noopener"><i>Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo</i></a>.
+            IEEE ICRA 2014, pp. 6054&ndash;6061.</li>
+          <li>MuJoCo documentation,
+            <a href="https://mujoco.readthedocs.io/en/stable/computation/index.html" target="_blank" rel="noopener">Computation chapter</a>.</li>
+          <li>A. M. Castro, F. N. Permenter, and X. Han.
+            <a href="https://doi.org/10.1109/TRO.2022.3209077" target="_blank" rel="noopener"><i>An Unconstrained Convex Formulation of Compliant Contact</i></a>. IEEE
+            Transactions on Robotics 39(2):1301&ndash;1320, 2023.
+            <a href="https://arxiv.org/abs/2110.10107" target="_blank" rel="noopener">arXiv:2110.10107</a>.</li>
+          <li>M. Li, Z. Ferguson, T. Schneider, T. Langlois, D. Zorin, D. Panozzo, C. Jiang, and D. M. Kaufman.
+            <a href="https://doi.org/10.1145/3386569.3392425" target="_blank" rel="noopener"><i>Incremental Potential Contact</i></a>. ACM Transactions on Graphics 39(4),
+            2020.</li>
+          <li>Z. Ferguson, M. Li, T. Schneider, F. Gil-Ureta, T. Langlois, C. Jiang, D. Zorin, D. M. Kaufman, and D.
+            Panozzo. <a href="https://doi.org/10.1145/3450626.3459802" target="_blank" rel="noopener"><i>Intersection-free Rigid Body Dynamics</i></a>. ACM Transactions on
+            Graphics 40(4), 2021.</li>
+          <li>L. Lan, D. M. Kaufman, M. Li, C. Jiang, and Y. Yang.
+            <a href="https://doi.org/10.1145/3528223.3530064" target="_blank" rel="noopener"><i>Affine Body Dynamics</i></a>. ACM Transactions on Graphics 41(4), 2022.</li>
+          <li>C. Giles, E. Diaz, and C. Yuksel. <a href="https://doi.org/10.1145/3731195" target="_blank" rel="noopener"><i>Augmented Vertex Block Descent</i></a>. ACM
+            Transactions on Graphics 44(4), 2025.</li>
+        </ul>
+      </li>
+      <li><span class="bold_text">Impact, validation, and open problems</span>
+        <ul>
+          <li>B. Smith, D. M. Kaufman, E. Vouga, R. Tamstorf, and E. Grinspun.
+            <a href="https://doi.org/10.1145/2185520.2185602" target="_blank" rel="noopener"><i>Reflections on Simultaneous Impact</i></a>. ACM Transactions on Graphics
+            31(4), 2012.</li>
+          <li>D. Stoianovici and Y. Hurmuzlu.
+            <a href="https://doi.org/10.1115/1.2788865" target="_blank" rel="noopener"><i>A Critical Study of the Applicability of Rigid-Body Collision Theory</i></a>.
+            Journal of Applied Mechanics 63(2):307&ndash;316, 1996.</li>
+          <li>J.-H. Wang, R. Setaluri, D. L. James, and D. K. Pai.
+            <a href="https://doi.org/10.1145/3072959.3073634" target="_blank" rel="noopener"><i>Bounce Maps: An Improved Restitution Model for Real-Time Rigid-Body Impact</i></a>.
+            ACM Transactions on Graphics 36(4), 2017.</li>
+          <li>P. J. Roache. <a href="https://doi.org/10.2514/2.457" target="_blank" rel="noopener"><i>Verification of Codes and Calculations</i></a>. AIAA Journal
+            36(5):696&ndash;702, 1998.</li>
+          <li>B. Acosta, W. Yang, and M. Posa.
+            <a href="https://doi.org/10.1109/LRA.2022.3174367" target="_blank" rel="noopener"><i>Validating Robotics Simulators on Real-World Impacts</i></a>. IEEE Robotics
+            and Automation Letters 7(3):6471&ndash;6478, 2022.</li>
+          <li>T. Erez, Y. Tassa, and E. Todorov.
+            <a href="https://doi.org/10.1109/ICRA.2015.7139807" target="_blank" rel="noopener"><i>Simulation tools for model-based robotics: Comparison of Bullet, Havok, MuJoCo, ODE and PhysX</i></a>.
+            IEEE ICRA 2015, pp. 4397&ndash;4404.</li>
+        </ul>
+      </li>
+    </ul>
+
     <div>&nbsp;</div>
   </div>
 </body>
