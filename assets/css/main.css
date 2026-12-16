@@ -355,6 +355,36 @@ h2.overview_ruled_element
     background: #000000;
 }
 
+/* Year heading on the Highlights page: clear space above, so a year does not
+   crowd the previous year's last video or credit line. */
+h2.year_heading
+{
+    margin-top: 1.6em;
+}
+
+/* Title above each video on the Highlights page (one project's reel). */
+h3.reel_title
+{
+    color: #000000;
+    font-size: 14pt;
+    font-weight: 700;
+    margin: 1.1em 0 .4em 0;
+}
+
+/* Small attribution line under a video, such as a music credit. Links stay
+   unbolded here so the credit reads as a footnote, not a heading. */
+.media_credit
+{
+    font-size: 8.5pt;
+    color: #808080;
+    margin: -4px 0 0 0;
+}
+
+.media_credit A
+{
+    font-weight: 400;
+}
+
 .video_embed
 {
     display: block;
