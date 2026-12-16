@@ -395,6 +395,13 @@ h3.reel_title
     border: 0;
 }
 
+/* Highlights page: the embed spans the full column, like the videos around it.
+   (autumn25 keeps the plain 648px .video_embed.) */
+.video_embed.full_width
+{
+    max-width: 100%;
+}
+
 /* Staff entries sit two per row, then stack once that no longer fits. These
    were inline widths, which a media query cannot override. */
 .staff_card
